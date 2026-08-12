@@ -57,15 +57,27 @@
 
 | 発表者 | 所属 | 講演タイトル |
 |---|---|---|
-| 木村俊介 | 北海道大学薬学研究院 | 呼吸器粘膜における異所性M細胞の誘導機構とその病理的役割 |
+木村俊介 | 薬学研究院 | 呼吸器粘膜における異所性M細胞の誘導機構とその病理的役割
+田中啓介 | 北海道大学　生命科学院　衛生化学研究室 | M細胞からの抗原取り込み制御機構の解明
+平郡 雄太 | 北海道大学大学院 農学研究院 分子生物学研究室 | 非AUG開始型上流ORFの探索と生理的役割
+
 
 ---
 
 ## ポスターセッション
-
 演題募集中
-
 ポスターボードは < H210 × W90 > のものを枚数分用意します。いわゆるA0ポスターが収まるサイズです。
+
+| 発表者 | 所属 | 講演タイトル |
+|---|---|---|
+|角広陸 | 北海道大学大学院農学院　微生物生理学研究室 | 環境細菌間の競合ダイナミクスの解析
+髙橋周奈 | 北海道大学薬学部 | 4.5SH linc RNAの染色体安定性維持における役割の解析
+大村拓也 | 北海道大学電子科学研究所 | 流体力学で解き明かす遊泳微生物の生存戦略
+曵地　究 | 北海道大学大学院　理学研究院 | Cytological observation of root growth promotion by Rhizobium sp. R129_E in Arabidopsis thaliana
+Minhyung Jung | National Institute of Advanced Industrial Science and Technology, Hokkaido Center | Bacterial symbiosis shapes sex-dependent environmental stress response in the host insects
+
+
+
 
 ---
 
