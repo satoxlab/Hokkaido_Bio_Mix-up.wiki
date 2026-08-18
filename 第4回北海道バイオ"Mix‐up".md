@@ -55,7 +55,7 @@
 |             |                | 休憩                                                                     |                                                                              |
 | 15:50-16:20 |                | Nazmi Harith Fadzilah（北海道大学農学研究院）                               | TBA               |
 | 16:20-17:00 |                | 平郡 雄太（北海道大学農学研究院）                                 | 非AUG開始型上流ORFの探索と生理的役割                               |
-| 17:10-18:10 | テクニカルセミナー | [東洋紡株式会社]() | TBA           |
+| 17:10-18:10 | テクニカルセミナー | [東洋紡株式会社](https://lifescience.toyobo.co.jp/user_data/category-ngs.php?_gl=1*1eqqb13*_ga*MTk1MjM2NDAwOS4xNzg3MDk3NTA3*_ga_EJHXTH32D4*czE3ODcwOTc1MDYkbzEkZzAkdDE3ODcwOTc1MDYkajYwJGwwJGgw) | シングルセル・微量RNA増幅技術：RT-RamDA法のご紹介           |
 | 18:30-      | ポスター発表・意見交換会 |                                                                  |                                                                              |
 
 ## 2026-08-26 （水）
