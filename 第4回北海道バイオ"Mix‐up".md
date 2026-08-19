@@ -119,11 +119,9 @@ Minhyung Jung | National Institute of Advanced Industrial Science and Technology
 ---
 
 # 参加申し込み
-
-参加登録は以下のGoogleフォームよりお願いいたします。
-
-https://docs.google.com/forms/d/e/1FAIpQLScifkBmwSY2H6voUtTOzG2e1dlPeZ0IfR0AX5c49WGrTbaXIw/viewform
-
+[2026-08-18] 締め切りました。
+~~参加登録は以下のGoogleフォームよりお願いいたします。~~
+~~https://docs.google.com/forms/d/e/1FAIpQLScifkBmwSY2H6voUtTOzG2e1dlPeZ0IfR0AX5c49WGrTbaXIw/viewform~~
 ---
 
 # 参加費・意見交換会
