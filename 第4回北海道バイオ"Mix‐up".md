@@ -111,18 +111,11 @@ Minhyung Jung | National Institute of Advanced Industrial Science and Technology
 北川 みゆ | 北海道大学大学院 農学院 分子生物学研究室 | 植物における糖飢餓に応答した複数uORFを介した翻訳制御
 塩崎兄典 | 北海道大学大学院農学院植物育種学研究室 | イネ雑種不稔遺伝子座S13の塩基多様性
 春日裕 | 北海道大学大学院農学院 微生物生理学研究室 | Vibrio属細菌の適応的実験室進化による褐藻バイオマス構成多糖利用能の向上
-
-
-
-
-
-
 ---
-
 ## テクニカルセミナー
 
-調整中
-
+- [MGI Tech／Erin Zhang](https://global-mgitech.com/): Genomics/Omics Solutions from MGI
+- [東洋紡株式会社](https://lifescience.toyobo.co.jp/user_data/category-ngs.php): シングルセル・微量RNA増幅技術：RT-RamDA法のご紹介
 ---
 
 # 参加申し込み
