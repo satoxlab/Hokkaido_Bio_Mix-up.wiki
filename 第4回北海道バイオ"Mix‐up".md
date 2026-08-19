@@ -102,6 +102,17 @@
 大村拓也 | 北海道大学電子科学研究所 | 流体力学で解き明かす遊泳微生物の生存戦略
 曵地　究 | 北海道大学大学院　理学研究院 | Cytological observation of root growth promotion by Rhizobium sp. R129_E in Arabidopsis thaliana
 Minhyung Jung | National Institute of Advanced Industrial Science and Technology, Hokkaido Center | Bacterial symbiosis shapes sex-dependent environmental stress response in the host insects
+稲垣裕介 | 北海道大学生命科学院 | 根圏常在細菌が分泌するペプチダーゼによる植物免疫誘導ペプチドの分解
+松本遼子 | 北海道大学生命科学院RNA生物学研究室 | メダカにおけるミエリンタンパク質Zwillingの機能解析
+小原大暉 | 生命科学院　RNA生物学研究室 | 分裂期特異的なPML構造体のダイナミクスとエンドソーム制御機能の解析
+宇野憧人 | 北海道大学農学院 | ２つのタンパク質をコードするシロイヌナズナ核コードmRNAの短い5′非翻訳領域が関与する翻訳制御機構
+田口みなみ | 北海道大学大学院農学院 植物育種学研究室 | 茎頂メリステム・葉原基の細胞配列を生み出す領域特異的な細胞分裂ルールの解析
+尾瀬農之 | 北海道大学大学院先端生命科学研究院 | IDRが持つ新しい機能に対する仮説
+北川 みゆ | 北海道大学大学院 農学院 分子生物学研究室 | 植物における糖飢餓に応答した複数uORFを介した翻訳制御
+塩崎兄典 | 北海道大学大学院農学院植物育種学研究室 | イネ雑種不稔遺伝子座S13の塩基多様性
+春日裕 | 北海道大学大学院農学院 微生物生理学研究室 | Vibrio属細菌の適応的実験室進化による褐藻バイオマス構成多糖利用能の向上
+
+
 
 
 
