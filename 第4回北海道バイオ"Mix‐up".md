@@ -53,7 +53,7 @@
 | 14:20-14:40 | 一般講演       | 奥居　美音（東京科学大学）                                 | Methylorubrum extorquens AM1株が持つ5-アミノレブリン酸合成酵素ホモログの生理的機能の比較解析        |
 | 14:40-15:40 | テクニカルセミナー | [MGI Tech / Erin Zhang]() | Genomics/Omics Solutions from MGI           |
 |             |                | 休憩                                                                     |                                                                              |
-| 15:50-16:20 |                | Nazmi Harith Fadzilah（北海道大学農学研究院）                               | TBA               |
+| 15:50-16:20 |                | Nazmi Harith Fadzilah（北海道大学農学研究院）                               | Discovering Novel Bioremediating Bacteria from a Common Urban Pest              |
 | 16:20-17:00 |                | 平郡 雄太（北海道大学農学研究院）                                 | 非AUG開始型上流ORFの探索と生理的役割                               |
 | 17:10-18:10 | テクニカルセミナー | [東洋紡株式会社](https://lifescience.toyobo.co.jp/user_data/category-ngs.php?_gl=1*1eqqb13*_ga*MTk1MjM2NDAwOS4xNzg3MDk3NTA3*_ga_EJHXTH32D4*czE3ODcwOTc1MDYkbzEkZzAkdDE3ODcwOTc1MDYkajYwJGwwJGgw) | シングルセル・微量RNA増幅技術：RT-RamDA法のご紹介           |
 | 18:30-      | ポスター発表・意見交換会 |                                                                  |                                                                              |
