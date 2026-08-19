@@ -41,28 +41,9 @@
 また、本研究会では例年どおり若手研究者・大学院生・学部学生の積極的な参加を歓迎しています。口頭発表やポスター発表を通じて研究分野を超えた議論を行い、新たな共同研究のきっかけとなることを期待しています。
 
 ---
+## プログラム
 
-<!DOCTYPE html><h1 cid="n0" mdtype="heading" class="md-end-block md-heading md-focus" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 2.25em; margin-top: 1rem; margin-bottom: 1rem; position: relative; font-weight: bold; line-height: 1.2; cursor: text; border-bottom-width: 1px; border-bottom-style: solid; border-bottom-color: rgb(238, 238, 238); caret-color: rgb(0, 122, 255); color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, &quot;SF Pro&quot;, sans-serif; font-style: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><span md-inline="plain" class="md-plain md-expand" style="box-sizing: border-box;">プログラム</span></h1><h2 cid="n2" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.75em; margin-top: 1rem; margin-bottom: 1rem; position: relative; font-weight: bold; line-height: 1.225; cursor: text; border-bottom-width: 1px; border-bottom-style: solid; border-bottom-color: rgb(238, 238, 238); caret-color: rgb(0, 122, 255); color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, &quot;SF Pro&quot;, sans-serif; font-style: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">2026年8月25日（火）</span></h2><ul class="ul-list" cid="n3" mdtype="list" data-mark="-" style="box-sizing: border-box; margin: 0.8em 0px; padding-left: 30px; position: relative; caret-color: rgb(0, 122, 255); color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, &quot;SF Pro&quot;, sans-serif; font-size: 9px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><li class="md-list-item" cid="n4" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative;"><p cid="n5" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">口頭発表</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">：北海道大学 理学部7号館 310号室</span></p></li><li class="md-list-item" cid="n6" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative;"><p cid="n7" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">ポスター発表・意見交換会</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">：北海道大学 理学部5号館 301号室</span></p></li></ul><figure class="md-table-fig table-figure" cid="n8" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; caret-color: rgb(0, 122, 255); color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, &quot;SF Pro&quot;, sans-serif; font-size: 9px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">
-時間 | 区分 | 発表者 | 講演タイトル
--- | -- | -- | --
-13:00–13:10 | 開会 | 佐藤 昌直（北海道大学大学院農学研究院） | はじめに
-13:10–14:10 | 特別講演 | 渡辺 友浩 博士（北海道大学低温科学研究所） | 微生物エネルギー代謝における電子分岐反応の役割と進化
-14:10–14:25 | 休憩 |   |  
-14:25–14:55 | 一般講演 | 平郡 雄太（北海道大学大学院農学研究院） | 非AUG開始型上流ORFの探索と生理的役割
-14:55–15:15 | 一般講演 | Nazmi Harith Fadzilah（北海道大学大学院農学研究院） | TBA
-15:15–16:15 | テクニカルセミナー | MGI Tech／Erin Zhang | Genomics/Omics Solutions from MGI
-16:15–16:25 | 休憩 |   |  
-16:25–16:40 | 一般講演 | 奥居 美音（東京科学大学） | Methylorubrum extorquens AM1株が持つ5-アミノレブリン酸合成酵素ホモログの生理的機能の比較解析
-16:40–16:55 | 一般講演 | Fiqih | 所属・演題確認中
-16:55–17:10 | 一般講演 | 田中 啓介（北海道大学生命科学院） | M細胞からの抗原取り込み制御機構の解明
-17:10–17:25 | 一般講演 | 神田 幸輝（北海道大学生命科学院） | 吸引流に対する繊毛虫ハルテリアの高速遊泳行動
-17:25–17:40 | 移動 |   | 理学部5号館301号室へ移動
-17:40–18:30 | ポスター発表 |   |  
-18:30–22:00 | 意見交換会 |   |  
-
-</figure><br class="Apple-interchange-newline"># プログラム
-
-## 2026年8月25日（火）
+### 2026年8月25日（火）
 
 - **口頭発表**：北海道大学 理学部7号館 310号室
 - **ポスター発表・意見交換会**：北海道大学 理学部5号館 301号室
@@ -70,7 +51,7 @@
 | 時間        | 区分               | 発表者                                                       | 講演タイトル                                                 |
 | ----------- | ------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 13:00–13:10 | 開会               | 佐藤 昌直（北海道大学大学院農学研究院）                      | はじめに                                                     |
-| 13:10–14:10 | 特別講演           | [[渡辺 友浩 博士（北海道大学低温科学研究所）](https://www2.lowtem.hokudai.ac.jp/micro-ecol/member/index.html)](https://www2.lowtem.hokudai.ac.jp/micro-ecol/member/index.html) | 微生物エネルギー代謝における電子分岐反応の役割と進化         |
+| 13:10–14:10 | 特別講演           | [渡辺 友浩 博士（北海道大学低温科学研究所）](https://www2.lowtem.hokudai.ac.jp/micro-ecol/member/index.html) | 微生物エネルギー代謝における電子分岐反応の役割と進化         |
 | 14:10–14:25 | 休憩               |                                                              |                                                              |
 | 14:25–14:55 | 一般講演           | 平郡 雄太（北海道大学大学院農学研究院）                      | 非AUG開始型上流ORFの探索と生理的役割                         |
 | 14:55–15:15 | 一般講演           | Nazmi Harith Fadzilah（北海道大学大学院農学研究院）          | Discovering Novel Bioremediating Bacteria from a Common Urban Pest                                                         |
@@ -84,7 +65,7 @@
 | 17:40–18:30 | ポスター発表       |                                                              |                                                              |
 | 18:30–22:00 | 意見交換会         |                                                              |                                                              |
 
-## 2026年8月26日（水）
+### 2026年8月26日（水）
 
 - **ポスター発表**：北海道大学 理学部5号館 301号室
 - **一般講演**：北海道大学 理学部7号館 310号室
@@ -93,9 +74,9 @@
 | ----------- | -------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 8:30–9:30   | ポスター発表         |                                                              |                                                              |
 | 9:30–9:45   | 移動                 |                                                              | 理学部7号館310号室へ移動                                     |
-| 9:45–10:45  | テクニカルセミナー   | [[東洋紡株式会社](https://lifescience.toyobo.co.jp/user_data/category-ngs.php)](https://lifescience.toyobo.co.jp/user_data/category-ngs.php) | シングルセル・微量RNA増幅技術：RT-RamDA法のご紹介            |
+| 9:45–10:45  | テクニカルセミナー   | [東洋紡株式会社](https://lifescience.toyobo.co.jp/user_data/category-ngs.php) | シングルセル・微量RNA増幅技術：RT-RamDA法のご紹介            |
 | 10:45–10:55 | 休憩                 |                                                              |                                                              |
-| 10:55–11:25 | 一般講演             | [[木村 俊介（北海道大学大学院薬学研究院）](https://researchmap.jp/skimura)](https://researchmap.jp/skimura) | 呼吸器粘膜における異所性M細胞の誘導機構とその病理的役割      |
+| 10:55–11:25 | 一般講演             | [木村 俊介（北海道大学大学院薬学研究院）](https://researchmap.jp/skimura)| 呼吸器粘膜における異所性M細胞の誘導機構とその病理的役割      |
 | 11:25–11:55 | 一般講演             | 横井さん                                                     | 所属・演題確認中                                             |
 | 11:55–12:35 | フォーラム・総合討論 | TBA                                                          | 生成AI当たり前の時代における研究・コラボレーションの変化と、本コミュニティの未来 |
 | 12:35–12:45 | 表彰・閉会           |                                                              |                                                              |
