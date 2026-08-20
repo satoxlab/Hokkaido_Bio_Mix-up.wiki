@@ -77,7 +77,8 @@
 | 9:45–10:45  | テクニカルセミナー   | [東洋紡株式会社](https://lifescience.toyobo.co.jp/user_data/category-ngs.php) | シングルセル・微量RNA増幅技術：RT-RamDA法のご紹介            |
 | 10:45–10:55 | 休憩                 |                                                              |                                                              |
 | 10:55–11:25 | 一般講演             | [木村 俊介（北海道大学大学院薬学研究院）](https://researchmap.jp/skimura)| 呼吸器粘膜における異所性M細胞の誘導機構とその病理的役割      |
-| 11:25–11:55 | 一般講演             | [Nazmi Harith Fadzilah（北海道大学大学院農学研究院）](https://hokudaiseibutsuyuuki.wixsite.com/natural-products/ministries)   | Discovering Novel Bioremediating Bacteria from a Common Urban Pest                                             |
+| 11:25–11:45 | 一般講演             | [Nazmi Harith Fadzilah（北海道大学大学院農学研究院）](https://hokudaiseibutsuyuuki.wixsite.com/natural-products/ministries)   | Discovering Novel Bioremediating Bacteria from a Common Urban Pest                                             |
+| 11:45–11:55 | 休憩                 |                                                              |                                                              
 | 11:55–12:35 | フォーラム・総合討論 | TBA                                                          | 生成AI当たり前の時代における研究・コラボレーションの変化と、本コミュニティの未来 |
 | 12:35–12:45 | 表彰・閉会           |                                                              |                                                              |
 | 12:45–13:00 | 片付け               |                                                              |                                                              |
