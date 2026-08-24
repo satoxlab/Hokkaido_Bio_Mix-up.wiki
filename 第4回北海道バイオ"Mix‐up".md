@@ -113,8 +113,6 @@ Minhyung Jung | National Institute of Advanced Industrial Science and Technology
 塩崎兄典 | 北海道大学大学院農学院植物育種学研究室 | イネ雑種不稔遺伝子座S13の塩基多様性
 春日裕 | 北海道大学大学院農学院 微生物生理学研究室 | Vibrio属細菌の適応的実験室進化による褐藻バイオマス構成多糖利用能の向上
 山本 彩翔 | 国立研究開発法人 産業技術総合研究所 バイオものづくり研究センター | 植物成長促進細菌 Pseudomonas sp. L105 の土壌微生物叢への影響とイネ根圏定着様式の解明
--- | -- | --
-
 
 
 ---
