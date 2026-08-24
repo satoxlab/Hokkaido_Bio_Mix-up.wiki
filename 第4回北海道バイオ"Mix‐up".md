@@ -17,17 +17,15 @@
 
 - **開催場所**
   - 北海道大学 理学部7号館 310号室（口頭発表）　[口頭発表会場への行き方はこちら](https://github.com/satoxlab/Hokkaido_Bio_Mix-up/blob/main/map.pdf)
+　　　
   - 北海道大学 理学部5号館 301号室（ポスター発表・意見交換会）[ポスター会場への行き方はこちら](https://github.com/satoxlab/Hokkaido_Bio_Mix-up/blob/main/map_301.pdf)
 
 - **オーガナイザー**
-
   - [中野亮平](https://researchmap.jp/rtnakano)（北海道大学大学院理学研究院）
   - [礒田玲華](https://researchmap.jp/reika-isoda)（産業技術総合研究所 バイオものづくり研究センター）
   - [高橋晃平](https://researchmap.jp/KoheiTaka)（JSPS特別研究員(PD); 北海道大学大学院工学研究院）
   - [前田智也](https://researchmap.jp/t0maeda)（北海道大学大学院農学研究院）
-
   - [佐藤昌直](https://researchmap.jp/satox)（北海道大学大学院農学研究院）【開催責任者】
-
 ---
 
 # 開催趣旨
