@@ -54,7 +54,7 @@
 | 13:10–14:10 | 特別講演           | [渡辺 友浩 博士（北海道大学低温科学研究所）](https://www2.lowtem.hokudai.ac.jp/micro-ecol/member/index.html) | 微生物エネルギー代謝における電子分岐反応の役割と進化         |
 | 14:10–14:25 | 休憩               |                                                              |                                                              |
 | 14:25–14:55 | 一般講演           | [平郡 雄太（北海道大学大学院農学研究院）](https://researchmap.jp/yuta_hiragori)                      | 非AUG開始型上流ORFの探索と生理的役割                         |
-| 14:55–15:15 | 一般講演           | [横井　佐織 (北海道大学大学院農学研究院）](https://researchers.general.hokudai.ac.jp/search/detail.html?systemId=1688239c171dd97e520e17560c007669)        | メダカにおけるコントラリアン個体の行動影響とその分子神経基盤                                                         |
+| 14:55–15:15 | 一般講演           | [横井　佐織 (北海道大学大学院薬学研究院）](https://researchers.general.hokudai.ac.jp/search/detail.html?systemId=1688239c171dd97e520e17560c007669)        | メダカにおけるコントラリアン個体の行動影響とその分子神経基盤                                                         |
 | 15:15–16:15 | テクニカルセミナー | [MGI Tech／Erin Zhang](https://global-mgitech.com/)                   | Genomics/Omics Solutions from MGI                            |
 | 16:15–16:25 | 休憩               |                                                              |                                                              |
 | 16:25–16:40 | 一般講演           | [奥居 美音（東京科学大学）](http://www.celltech.bio.titech.ac.jp/member.html)                                    | *Methylorubrum extorquens* AM1株が持つ5-アミノレブリン酸合成酵素ホモログの生理的機能の比較解析 |
