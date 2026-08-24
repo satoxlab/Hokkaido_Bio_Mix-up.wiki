@@ -58,7 +58,7 @@
 | 15:15–16:15 | テクニカルセミナー | [MGI Tech／Erin Zhang](https://global-mgitech.com/)                   | Genomics/Omics Solutions from MGI                            |
 | 16:15–16:25 | 休憩               |                                                              |                                                              |
 | 16:25–16:40 | 一般講演           | [奥居 美音（東京科学大学）](http://www.celltech.bio.titech.ac.jp/member.html)                                    | *Methylorubrum extorquens* AM1株が持つ5-アミノレブリン酸合成酵素ホモログの生理的機能の比較解析 |
-| 16:40–16:55 | 一般講演           | [Fiqih Ramadhan （北海道大学生命科学院）](https://rtnakanolab.com/members/)       | Identification of Bacteriophages Targeting Arabidopsis thaliana Root Commensal Bacteria                                             |
+| 16:40–16:55 | 一般講演           | [Fiqih Ramadhan （北海道大学生命科学院）](https://rtnakanolab.com/members/)       | Identification of Bacteriophages Targeting _Arabidopsis thaliana_ Root Commensal Bacteria                                             |
 | 16:55–17:10 | 一般講演           | 田中 啓介（北海道大学生命科学院）                            | M細胞からの抗原取り込み制御機構の解明                        |
 | 17:10–17:25 | 一般講演           | 神田 幸輝（北海道大学生命科学院）                            | 吸引流に対する繊毛虫ハルテリアの高速遊泳行動                 |
 | 17:25–17:40 | 移動               |                                                              | 理学部5号館301号室へ移動                                     |
