@@ -18,7 +18,7 @@
 - **開催場所**
   - 北海道大学 理学部7号館 310号室（口頭発表）　[口頭発表会場への行き方はこちら](https://github.com/satoxlab/Hokkaido_Bio_Mix-up/wiki/口頭発表会場への行き方)
 　　　
-  - 北海道大学 理学部5号館 301号室（ポスター発表・意見交換会）[ポスター会場への行き方はこちら](https://github.com/satoxlab/Hokkaido_Bio_Mix-up/blob/main/map_301.pdf)
+  - 北海道大学 理学部5号館 301号室（ポスター発表・意見交換会）[ポスター会場への行き方はこちら](https://github.com/satoxlab/Hokkaido_Bio_Mix-up/wiki/ポスター会場（理学部５号館3%E2%80%9001）への行き方)
 
 - **オーガナイザー**
   - [中野亮平](https://researchmap.jp/rtnakano)（北海道大学大学院理学研究院）
